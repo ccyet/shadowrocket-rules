@@ -1,0 +1,5 @@
+# 走默认代理 PROXY（优先于其他规则）
+DOMAIN-SUFFIX,ccyet.github.io
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,lbkrs.com

@@ -1,0 +1,2 @@
+# 强制直连（优先于其他规则）
+DOMAIN-KEYWORD,snssdk

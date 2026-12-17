@@ -1,0 +1,32 @@
+name: Sync upstream rules
+
+on:
+  schedule:
+    - cron: "0 20 * * *"   # 每天北京时间 04:00
+  workflow_dispatch:        # 可在 Actions 页面手动运行
+  push:
+    paths:
+      - sources.txt
+      - scripts/sync.sh
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch upstream lists
+        run: bash scripts/sync.sh
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/upstream
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "chore: sync upstream rules $(date -u +%F)"
+            git push
+          fi
