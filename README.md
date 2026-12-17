@@ -6,7 +6,7 @@
 
 | 路径 | 作用 | 谁维护 |
 |---|---|---|
-| `Spark.conf` | 主配置，手机端通过 update-url 自动更新 | 自己 |
+| `ccrocket.conf` | 主配置，手机端通过 update-url 自动更新 | 自己 |
 | `rules/custom/*.list` | 自定义规则（直连、代理、Claude、TikTok、Tailscale 等） | 自己 |
 | `rules/upstream/*.list` | 上游规则的副本 | GitHub Actions 每日自动同步 |
 | `sources.txt` | 上游规则源清单 | 自己 |
@@ -36,7 +36,7 @@
 Shadowrocket → 配置 → 右上角 + → 粘贴：
 
 ```
-https://raw.githubusercontent.com/ccyet/shadowrocket-rules/main/Spark.conf
+https://raw.githubusercontent.com/ccyet/shadowrocket-rules/main/ccrocket.conf
 ```
 
 > 本仓库公开，不要提交 MITM 证书或任何密码。
