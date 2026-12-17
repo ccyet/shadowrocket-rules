@@ -1,4 +1,4 @@
-# 走住宅IP：Claude / Anthropic 及其遥测统计、TikTok
+# 走 Claude 策略组：Claude / Anthropic 及其遥测统计
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,datadoghq.eu
 DOMAIN-SUFFIX,statsigapi.net
@@ -14,4 +14,3 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,tiktok
